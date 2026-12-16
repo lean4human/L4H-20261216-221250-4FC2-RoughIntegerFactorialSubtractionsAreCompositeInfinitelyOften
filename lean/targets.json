@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-221250-4FC2-RoughIntegerFactorialSubtractionsAreCompositeInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "05dc6f00118bf674ac9a3d0fa2e9aae626e0ae0dfb1a85bf88f707316232bdd0",
+      "source": {
+        "revision": "71eb746f26f8effe52d182542737e605f07d121f",
+        "path": "README.md",
+        "sha256": "71b34d821a6de58cb6055594d506fe0202d8d6329178474cdf48c62e332fc874",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Guy, 3rd ed. (2004), A2, p. 11, Erdős’s suggestion immediately after the examples 101 and 211. Exact statement in Erdős Problems 1059, the paragraph below the main question beginning with the attribution to Erdős and then the sentence beginning “Erdős suggested it may be easier”.",
+        "prior_credit": "Paul Erdős suggested the integer question and Richard K. Guy reported it after the prime question.\n保罗·埃尔德什提出这个整数问题，理查德·K·盖伊在素数问后记录了它。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many positive integers $n$ for which there is a positive integer $\\ell$ with $\\ell!<n\\le(\\ell+1)!$, every prime divisor $q$ of $n$ satisfies $q>\\ell$, and $n-k!$ is composite for every integer $k$ with $1\\le k\\le\\ell$?",
+          "title": "Erdős Problem 1059 on integers with no small prime factor and composite factorial differences",
+          "value": "The target fixes the changing factorial interval and prime-divisor cutoff. It lets a proof or disproof address Erdős’s suggested integer question directly, with the same strict meaning of compositeness for each difference."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个正整数 $n$，使得存在一个正整数 $\\ell$ 满足 $\\ell!<n\\le(\\ell+1)!$，$n$ 的每个素因子 $q$ 都满足 $q>\\ell$，且对每个满足 $1\\le k\\le\\ell$ 的整数 $k$，差 $n-k!$ 都是合数？",
+          "title": "埃尔德什第 1059 题中无小素因子且阶乘差均为合数的整数",
+          "value": "形式化明确了随整数变化的阶乘区间和素因子下界，使证明或否证能够直接回答埃尔德什提出的整数问，并对每个差值采用严格的合数条件。"
+        }
+      }
+    }
+  }
 }
